@@ -1,0 +1,61 @@
+{
+  "car": "#10 Oreca 908",
+  "class": "X 999",
+  "stats": {
+    "power": "541 KW",
+    "torque": "1245.5 N-m",
+    "weight": "918 KG",
+    "front_distribution": "40%",
+    "displacement": "5.5 L"
+  },
+  "tune_setup": {
+    "tires": {
+      "tire_pressure_front": { "min": 1.0, "max": 3.8, "current": 1.9 },
+      "tire_pressure_rear": { "min": 1.0, "max": 3.8, "current": 1.7 }
+    },
+    "gearing": {
+      "final_drive": { "min": null, "max": null, "current": 2.48 },
+      "gear_1st": { "min": null, "max": null, "current": 2.14 },
+      "gear_2nd": { "min": null, "max": null, "current": 1.65 },
+      "gear_3rd": { "min": null, "max": null, "current": 1.31 },
+      "gear_4th": { "min": null, "max": null, "current": 1.06 },
+      "gear_5th": { "min": null, "max": null, "current": 0.90 },
+      "gear_6th": { "min": null, "max": null, "current": 0.78 }
+    },
+    "alignment": {
+      "camber_front": { "min": -5.0, "max": 5.0, "current": -3.5 },
+      "camber_rear": { "min": -5.0, "max": 5.0, "current": -2.0 },
+      "toe_front": { "min": -5.0, "max": 5.0, "current": -0.3 },
+      "toe_rear": { "min": -5.0, "max": 5.0, "current": -0.2 },
+      "front_caster_angle": { "min": 0.0, "max": 7.0, "current": 7.0 }
+    },
+    "anti_roll_bars": {
+      "front": { "min": 1.00, "max": 40.00, "current": 16.00 },
+      "rear": { "min": 1.00, "max": 40.00, "current": 26.00 }
+    },
+    "springs": {
+      "springs_front": { "min": 18.9, "max": 141.5, "current": 120.0 },
+      "springs_rear": { "min": 18.9, "max": 141.5, "current": 141.5 },
+      "ride_height_front": { "min": 9.0, "max": 14.0, "current": 9.0 },
+      "ride_height_rear": { "min": 9.0, "max": 14.0, "current": 10.9 }
+    },
+    "aero": {
+      "downforce_front": { "min": 169, "max": 281, "current": 200 },
+      "downforce_rear": { "min": 296, "max": 492, "current": 390 }
+    },
+    "damping": {
+      "rebound_stiffness_front": { "min": 1.0, "max": 12.0, "current": 8.1 },
+      "rebound_stiffness_rear": { "min": 1.0, "max": 12.0, "current": 12.0 },
+      "bump_stiffness_front": { "min": 1.0, "max": 12.0, "current": 5.4 },
+      "bump_stiffness_rear": { "min": 1.0, "max": 12.0, "current": 8.1 }
+    },
+    "braking": {
+      "braking_force_balance": { "min": 0, "max": 100, "current": 55 },
+      "braking_force_pressure": { "min": 0, "max": 200, "current": 100 }
+    },
+    "differential": {
+      "rear_acceleration": { "min": 0, "max": 100, "current": 50 },
+      "rear_deceleration": { "min": 0, "max": 100, "current": 35 }
+    }
+  }
+}
